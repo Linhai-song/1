@@ -1,4 +1,5 @@
 # Unreal Template Project
+# Group 7
 
 *Unreal template project. Includes, ignore files, lfs setup files (attributes).*
 
